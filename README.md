@@ -1,0 +1,1 @@
+# gasolineras-galicia-azure

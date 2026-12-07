@@ -194,7 +194,10 @@ Análisis exploratorio con `scripts/explorar_hoy.py` sobre un solo día de datos
 
 ## 📄 Fuente de datos
 
-[Precios de carburantes en las gasolineras españolas](https://datos.gob.es/es/catalogo/e05068001-precio-de-carburantes-en-las-gasolineras-espanolas) — Ministerio para la Transición Ecológica y el Reto Demográfico, publicado en datos.gob.es.
+Precios de carburantes en las gasolineras españolas — Ministerio para la Transición Ecológica y el Reto Demográfico.
+
+- [Ficha del conjunto de datos en datos.gob.es](https://datos.gob.es/gl/catalogo/e05068001-precio-de-carburantes-en-las-gasolineras-espanolas)
+- [Documentación de la API REST](https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/help)
 
 ## 👤 Autor
 

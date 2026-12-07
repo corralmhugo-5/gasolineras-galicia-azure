@@ -180,7 +180,7 @@ Análisis exploratorio con `scripts/explorar_hoy.py` sobre un solo día de datos
 
 ## 🗺️ Próximos pasos
 
-- [x] Data Lake (ADLS Gen2) con capas `raw` y `processed`
+- [x] Data Lake (ADLS Gen2) con contenedores `raw` y `processed`
 - [x] Ingesta diaria automática con Azure Functions
 - [x] Transformación a Parquet
 - [x] Despliegue en Azure con identidad administrada
@@ -195,8 +195,6 @@ Análisis exploratorio con `scripts/explorar_hoy.py` sobre un solo día de datos
 ## 📄 Fuente de datos
 
 Precios de carburantes en las gasolineras españolas — Ministerio para la Transición Ecológica y el Reto Demográfico.
-
-- [Ficha del conjunto de datos en datos.gob.es](https://datos.gob.es/gl/catalogo/e05068001-precio-de-carburantes-en-las-gasolineras-espanolas)
 - [Documentación de la API REST](https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/help)
 
 ## 👤 Autor

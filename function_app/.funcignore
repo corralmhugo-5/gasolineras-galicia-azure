@@ -8,7 +8,7 @@ test
 .venv
 
 
-# Azurite (emulador local)
+# Azurite (es el emulador local)
 __blobstorage__/
 __queuestorage__/
 __azurite_db_*.json

@@ -2,9 +2,9 @@
 
 Pipeline de datos **serverless** en Microsoft Azure que descarga cada día los precios de los combustibles de las **~740 gasolineras de Galicia**, los guarda en un **Data Lake** y los transforma a **Parquet** listo para analizar.
 
-La API pública del Ministerio solo ofrece el precio **del momento**: no guarda histórico. Este proyecto construye ese histórico día a día, para poder analizar la evolución de los precios por zona, marca y combustible.
+La API pública del Ministerio solo ofrece el precio **del momento** (no guarda histórico). Este proyecto construye ese histórico día a día, para poder analizar la evolución de los precios por zona, marca y combustible.
 
-> Proyecto personal de portfolio · Máster en Big Data Analytics
+> Proyecto personal 
 
 ---
 
@@ -22,7 +22,7 @@ flowchart LR
 
 **Flujo diario:**
 
-1. Un **Timer trigger** ejecuta la Function cada día a las 08:00 UTC (09:00 en España en invierno).
+1. Un **Timer trigger** ejecuta la Function cada día a las 09:00.
 2. Descarga los precios de todas las gasolineras de Galicia desde la API del Ministerio.
 3. Guarda el JSON original en `raw/fecha=YYYY-MM-DD/precios.json`.
 4. Lo limpia con `transform.py` y guarda el resultado en `processed/precios/fecha=YYYY-MM-DD/precios.parquet`.

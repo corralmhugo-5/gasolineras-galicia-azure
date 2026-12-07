@@ -63,22 +63,6 @@ gasolineras-galicia-azure/
 
 ---
 
-## 🧹 Transformación (`raw` → `processed`)
-
-Problemas detectados en los datos de la API y cómo se resuelven en `transform.py`:
-
-| Problema en el dato original | Solución |
-|---|---|
-| 40+ columnas, la mayoría vacías (hidrógeno, metanol, amoniaco…) | Se conservan **16 columnas útiles**, renombradas en `snake_case` |
-| Precios y coordenadas como texto con coma decimal (`"1,459"`) | Conversión a número (`1.459`) |
-| Nombres con artículo al final (`CORUÑA (A)`, `Coruña (A)`) | Normalización a `A Coruña` |
-| Precios imposibles por errores de la fuente | Valores fuera de 0,50–4,00 €/L pasan a nulo |
-| Gasolineras sin ningún precio de los combustibles analizados | Se descartan |
-| Sin fecha en cada registro | Se añaden `fecha` y `fecha_actualizacion` |
-| Cambios futuros en la API | Si falta alguna columna esperada, la ejecución falla con un error explícito en vez de guardar datos incorrectos |
-
-Las gasolineras de **venta restringida** (`tipo_venta = R`, p. ej. cooperativas) no se eliminan: se conservan etiquetadas y es la capa de análisis la que decide filtrarlas.
-
 ### Esquema de `processed/precios`
 
 | Columna | Tipo | Descripción |

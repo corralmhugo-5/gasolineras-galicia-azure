@@ -198,4 +198,8 @@ Análisis exploratorio con `scripts/explorar_hoy.py` sobre un solo día de datos
 
 ## 👤 Autor
 
-**Hugo Corral Muiño** · [GitHub](https://github.com/corralmhugo-5)
+**Hugo Corral Muiño**
+
+[![GitHub](https://img.shields.io/badge/GitHub-corralmhugo--5-181717?logo=github&logoColor=white)](https://github.com/corralmhugo-5)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?logo=microsoftazure&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
